@@ -19,7 +19,7 @@ public:
             }
             // Right half is sorted
             else {
-                if (target > nums[mid] && target <= nums[e]) {
+                if (target >= nums[mid] && target <= nums[e]) {
                     s = mid + 1;
                 } else {
                     e = mid - 1;
